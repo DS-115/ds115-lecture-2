@@ -1,0 +1,30 @@
+# Workflow: Render and publish a Quarto website
+#
+# This workflow will publish your Quarto website to `gh-pages`
+# branch when there is a push to the main branch, or when you invoke it manually.
+#
+# For more information, see: https://quarto.org/docs/github-actions
+
+on:
+  push:
+    branches: ["main"]
+
+  # Allow manual workflow dispatch
+  workflow_dispatch:
+
+# Write permissions for Quarto actions
+permissions:
+  contents: read
+
+name: Publish Quarto Website
+
+jobs:
+  # Deploy the website
+  deploy:
+    # Upload the website deployment
+    uses: quarto-dev/quarto-actions/publish-website@v3
+    with:
+      target: gh-pages
+    # Set write permissions for the Quarto action to deploy the website
+    permissions:
+      contents: write

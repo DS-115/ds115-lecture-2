@@ -1,0 +1,18 @@
+---
+title: "Lecture 2: From Observations to Answers"
+subtitle: "DS 115: Exploring Data Science · Lecture 2 of 6"
+---
+
+## About this lecture
+
+Working from raw observations to answers: exploring, cleaning, and summarizing student success data, and making a simple prediction.
+
+**[Open the lecture slides →](slides/day2.html)**
+
+## In the course
+
+**DS 115: Exploring Data Science** is a six-lecture course. This is Lecture 2 of 6.
+
+- [DS 115 course home](https://DS-115.github.io/ds115/)
+- Previous: [Lecture 1 — What is Data Science, and why is it so broad?](https://DS-115.github.io/ds115-lecture-1/)
+- Next: [Lecture 3 — Data Science in the Workplace](https://DS-115.github.io/ds115-lecture-3/)
